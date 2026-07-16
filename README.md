@@ -2,7 +2,7 @@
 # PLEASE NOTE:  workflow.yaml in root to copy
 # ###########################################################
 
-# disastor-hackers-org
+# disastor-hackers-org  really!?
 
 This app is a Vue.js-based clone of [Hacker News](https://hn.ycombinator.com).
 
